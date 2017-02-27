@@ -15,7 +15,7 @@ Next, you will need to either download ROSS separately, or use the submodule fun
 If you already downloaded ROSS separately, do the following: <br />
 `rm -rf ./ROSS` <br />
 `ln -s /path/to/ROSS ./` <br />
-Which should create a symbolic link from ROSS to the ROSS folder in NeMo <br />
+Which should create a symbolic link from the downloaded ROSS to the ROSS folder in NeMo <br />
 
 Finally, configure cmake and build NeMo
 `mkdir build` <br />
