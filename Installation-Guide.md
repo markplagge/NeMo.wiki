@@ -12,7 +12,7 @@ Next, you will need to either download ROSS separately, or use the submodule fun
 `git submodule init` <br />
 `git submodule update` <br />
 
-If you already downloaded ROSS separately do the following: <br />
+If you already downloaded ROSS separately, do the following: <br />
 `rm -rf ./ROSS` <br />
 `ln -s /path/to/ROSS ./` <br />
 Which should create a symbolic link from ROSS to the ROSS folder in NeMo <br />
