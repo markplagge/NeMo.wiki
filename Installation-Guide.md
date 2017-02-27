@@ -15,9 +15,9 @@ Next, you will need to either download ROSS separately, or use the submodule fun
 If you already downloaded ROSS separately, do the following: <br />
 `rm -rf ./ROSS` <br />
 `ln -s /path/to/ROSS ./` <br />
-Which should create a symbolic link from the downloaded ROSS to the ROSS folder in NeMo <br />
+Which should create a symbolic within the NeMo directory to the downloaded ROSS folder.<br />
 
-Finally, configure cmake and build NeMo
+Finally, configure cmake and build NeMo:
 `mkdir build` <br />
 `cd build` <br />
 `ARCH=x86_64 CC=mpicc cmake ../` Other options for ARCH include i386 (for 32-bit machines), bgp, and bgq (for blue gene systems) <br />
