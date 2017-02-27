@@ -1,4 +1,4 @@
-# Build Steps
+## Build Steps
 
 `git clone https://github.com/markplagge/NeMo.git` <br />
 `cd NeMo` <br />
